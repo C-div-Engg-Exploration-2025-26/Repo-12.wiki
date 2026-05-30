@@ -1,6 +1,7 @@
 **#  Sprint 1**
 
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/4cf88451-6723-4f2b-a032-1daaed86a936" />
+
 ## Rack-and-pinion based vertical positioning mechanism used for sensor movement.
 
 
@@ -15,6 +16,7 @@
 
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/a673ee7c-0d48-4da7-9079-0e6f028065e5" />
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/9791ac58-8f9e-4bb8-b765-091bc077403a" />
+
 ## Final Prototype Development and Operational Testing
 
 # BOM Sheet
