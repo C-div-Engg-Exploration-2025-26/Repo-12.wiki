@@ -24,6 +24,14 @@ Embodied Energy = Volume × Unit Embodied Energy
 
 EE Total = 0.809 MJ
 
-### Conclusion
+## Justification for the Material Used
 
-The embodied energy analysis of the 3D Scanner prototype indicates a total embodied energy of approximately 0.809 MJ. The foam sheet base contributes the largest portion of the embodied energy, followed by the acrylic structural components. Replacing acrylic sheets with recycled plastic and foam sheets with corkboard can significantly reduce the environmental impact of the prototype. The analysis shows that an average reduction of approximately 44.6% in embodied energy can be achieved through the use of alternative sustainable materials.
+### Acrylic Sheet
+
+Acrylic sheet was chosen as the primary material for the 3D Scanner prototype because it is lightweight, easy to fabricate, and provides sufficient strength for the structure. It was used to manufacture the frame, rack-and-pinion mechanism, gear components, and support structures of the scanner.
+
+The transparency of acrylic also made it easier to inspect and align the moving parts during assembly and testing. In addition, acrylic can be cut and shaped easily, making it suitable for developing custom components required for the prototype.
+
+From a sustainability perspective, acrylic has a relatively lower embodied energy compared to many conventional materials and can be recycled. Its lightweight nature also reduces transportation energy requirements.
+
+Based on the embodied energy analysis, replacing acrylic with recycled plastic and using other sustainable alternatives can reduce the overall embodied energy of the 3D Scanner prototype by approximately **44.6%**. Therefore, acrylic was selected as a suitable material that provides a balance between strength, manufacturability, cost, and sustainability.
