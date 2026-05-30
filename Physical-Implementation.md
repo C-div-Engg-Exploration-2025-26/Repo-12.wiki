@@ -1,4 +1,5 @@
 **#  Sprint 1**
+
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/4cf88451-6723-4f2b-a032-1daaed86a936" />
 ## Rack-and-pinion based vertical positioning mechanism used for sensor movement.
 
@@ -6,6 +7,7 @@
 **## Sprint 2**
 
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/f7569284-28cd-4552-8b0e-718a24ff19ea" />
+
 ## Rotating platform used for capturing object profiles from multiple angles. 
 
 
