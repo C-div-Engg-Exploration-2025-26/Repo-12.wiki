@@ -21,3 +21,13 @@
 
 # BOM Sheet
 <img width="720" height="1280" alt="WhatsApp Image 2026-05-30 at 3 27 04 PM" src="https://github.com/user-attachments/assets/2df0be13-b0cb-4ff8-b515-a9f3cac004d9" />
+
+https://github.com/user-attachments/assets/f5e4a241-bbbf-44d8-ab2a-48ea14175779
+
+
+https://github.com/user-attachments/assets/06aeee42-f83a-427d-af30-8b2a6c6c184a
+
+
+https://github.com/user-attachments/assets/7c7d7023-129d-4d1a-a748-977e149a67bb
+
+
